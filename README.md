@@ -112,7 +112,7 @@ def scan_ip(ip):
 ## Related Projects
 
 - [awesome-free-research-apis](https://github.com/spinov001-art/awesome-free-research-apis) — 30+ free API toolkits
-- [Apify scrapers](https://apify.com/spinov001) — 77 web scraping tools
+- [Apify scrapers](https://apify.com/knotless_cadence) — 88+ web scraping tools
 - [Dev.to articles](https://dev.to/0012303) — 440+ tutorials
 
 ## License
