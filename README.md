@@ -115,6 +115,18 @@ def scan_ip(ip):
 - [Apify scrapers](https://apify.com/knotless_cadence) — 88+ web scraping tools
 - [Dev.to articles](https://dev.to/0012303) — 440+ tutorials
 
+
+
+---
+
+## Author
+
+Built by Alex Spinov — I build production-grade web scrapers and data tools.
+
+- [88+ ready-made scrapers on Apify](https://apify.com/knotless_cadence) — Reddit, YouTube, HN, Trustpilot, and more
+- Custom scraper or API integration in 24-48h
+- Email: **spinov001@gmail.com**
+
 ## License
 
 MIT
